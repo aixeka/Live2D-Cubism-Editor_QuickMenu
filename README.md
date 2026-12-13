@@ -1,5 +1,9 @@
 使用DSH制作
 
+<img width="415" height="214" alt="popup" src="https://github.com/user-attachments/assets/e3082ed7-0f04-45f8-a959-4c1005ef343b" />
+<img width="1000" height="660" alt="editor" src="https://github.com/user-attachments/assets/8b487389-4384-4d63-afcc-2d7852b6639f" />
+
+
 Live2D Cubism 快捷菜单（W 键） v1.1
 =====================================
 
